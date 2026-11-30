@@ -119,15 +119,13 @@ const AUDIENCE = [
   ["Voice-first people", "Anyone who finds typing slow can do most things just by speaking.", "#5fd48a"],
 ];
 
-const BUILT = ["React", "Vite", "Flask", "Web Speech API", "MyMemory translation", "Wikipedia", "OpenAI (optional)"];
-
 const VOICE_TIPS = [
   "Speak in short, clear sentences.",
   "Find a quiet spot or move closer to the microphone.",
   "Allow microphone access when your browser asks.",
 ];
 
-const FOOT_LINKS = [["lp-how", "How it works"], ["lp-who", "Who it helps"], ["lp-built", "Built with"]];
+const FOOT_LINKS = [["lp-how", "How it works"], ["lp-who", "Who it helps"]];
 
 function Logo() {
   return (
@@ -350,20 +348,6 @@ export default function Landing() {
           {AUDIENCE.map(([t, d, c], n) => (
             <article key={t} {...tilt} style={{ "--d": `${n * 0.08}s`, "--c": c }}><h3>{t}</h3><p>{d}</p></article>
           ))}
-        </div>
-      </section>
-
-      <section className="lp-section lp-wrap lp-reveal" id="lp-built">
-        <h2>Ready from the first minute</h2>
-        <div className="lp-two">
-          <div className="lp-card" {...tilt}>
-            <h3>No sign-up needed</h3>
-            <p>EchoBridge answers common questions and translates with no account and no AI key. Add an OpenAI key later when you want open-ended conversation.</p>
-          </div>
-          <div className="lp-card dark" {...tilt}>
-            <h3>Built with</h3>
-            <ul className="lp-chips">{BUILT.map((b) => <li key={b}>{b}</li>)}</ul>
-          </div>
         </div>
       </section>
 
